@@ -1,0 +1,50 @@
+body {
+  background: linear-gradient(to right, #0f417a, #2399dd);
+}
+
+.form-container {
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid #000;
+    border-radius: 30px;
+    width: 18%;
+    margin: 10% auto;
+    padding: 30px;
+}
+
+img {
+    width: 70%;
+}
+
+label {
+    display: block;
+    text-align: left;
+}
+
+input {
+  background-color: transparent;
+  border: 1px solid #252424;
+  border-radius: 5px;
+  color: #ffffff;
+  padding: 3%;
+}
+
+::placeholder {
+    color: #ffffff;
+    opacity: 50%;
+}
+
+i {
+    height: 100%;
+}
+
+.name-input, .password-input {
+    display: flex;
+    justify-content: space-between;
+} 
+
+footer {
+    display: block ;
+    text-align: center;
+}
