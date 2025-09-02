@@ -1,5 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Luxurious+Roman&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
 body {
   background: linear-gradient(to right, #0f417a, #2399dd);
+  font-family: "Luxurious Roman", serif;
+  font-weight: 400;
+  font-style: normal;
 }
 
 .form-container {
@@ -13,6 +23,10 @@ body {
     padding: 30px;
 }
 
+.form-container h1 {
+    display: block;
+}
+
 img {
     width: 70%;
 }
@@ -24,10 +38,11 @@ label {
 
 input {
   background-color: transparent;
-  border: 1px solid #252424;
-  border-radius: 5px;
   color: #ffffff;
   padding: 3%;
+  margin: 2%;
+  width: 95%;
+
 }
 
 ::placeholder {
@@ -36,15 +51,25 @@ input {
 }
 
 i {
-    height: 100%;
+    align-items: center;
+    justify-content: center;
 }
 
 .name-input, .password-input {
-    display: flex;
+    display: inline-flex;
     justify-content: space-between;
+    width: 100%;
+    border: 0.1px solid #000;
+    border-radius: 8px;
 } 
 
 footer {
     display: block ;
     text-align: center;
+}
+
+.submit-btn {
+    margin-top: 10%;
+    padding: 4%;
+    width: 45%;
 }
